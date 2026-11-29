@@ -1,5 +1,5 @@
 {
-  "_petunjuk": "Ubah file ini untuk mengganti profil pondok, banner, kontak, rekening, dan artikel. Nilai null berarti bagian itu disembunyikan. Agar konten bisa diperbarui tanpa rilis ulang, unggah file ini ke website pondok (HTTPS) lalu isi KONTEN_URL di src/config.js.",
+  "_petunjuk": "Ubah file ini untuk mengganti profil pondok, jadwal, kontak, rekening, dan artikel, lalu jalankan ./scripts/terbit-web.sh. Nilai null atau daftar kosong disembunyikan.",
   "versi": 2,
   "pondok": {
     "nama": "Pondok Pesantren Babussalam",
