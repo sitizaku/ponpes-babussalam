@@ -1,0 +1,251 @@
+{
+  "_petunjuk": "Ubah file ini untuk mengganti profil pondok, banner, kontak, rekening, dan artikel. Nilai null berarti bagian itu disembunyikan. Agar konten bisa diperbarui tanpa rilis ulang, unggah file ini ke website pondok (HTTPS) lalu isi KONTEN_URL di src/config.js.",
+  "versi": 2,
+  "pondok": {
+    "nama": "Pondok Pesantren Babussalam",
+    "yayasan": "Yayasan Pondok Pesantren Babussalam",
+    "slogan": "International Islamic Boarding School Tempurejo Jember",
+    "alamat": "Jl. Dr. Soebandi No. 38, Kauman, Kec. Tempurejo, Kab. Jember 68173",
+    "pengasuh": "K.H. Ahmad Said Musaffa",
+    "whatsapp": [
+      "081334732352",
+      "081222666390"
+    ],
+    "email": null,
+    "website": null,
+    "instagram": null,
+    "youtube": null,
+    "facebook": null,
+    "foto": "img/gerbang.webp",
+    "fotoKeterangan": "Gambar rancangan gerbang Pondok Pesantren Babussalam",
+    "berdiri": "22 Oktober 2020",
+    "program": [
+      "Tahfidz Al-Qur'an",
+      "Pendalaman Kitab Kuning dengan ilmu alat (Nahwu dan Sharaf)",
+      "Bahasa Arab dan Bahasa Inggris",
+      "Berkuda dan memanah"
+    ],
+    "sejarah": {
+      "judul": "Sejarah Berdirinya Pondok Pesantren Babussalam",
+      "isi": [
+        "Pondok Pesantren Babussalam resmi berdiri pada tanggal 22 Oktober 2020, sebuah tanggal yang sarat makna karena bertepatan dengan peringatan Hari Santri Nasional. Kelahiran pesantren ini tidak berangkat dari kemegahan, melainkan lahir dari keprihatinan mendalam dan kepedulian sosial sang pendiri, KH. Ahmad Said Musaffa, terhadap kondisi generasi muda di lingkungan sekitarnya.",
+        "Pada masa itu, KH. Ahmad Said Musaffa menyaksikan realitas yang meresahkan: banyak anak muda dan remaja yang menghabiskan waktu dengan berkerumun dan berjoget di pinggir jalan menggunakan pengeras suara (sound) kecil tanpa arah yang jelas. Di sisi lain, beliau juga menyoroti tingginya angka pengangguran di kalangan lulusan sekolah maupun alumni pesantren, serta banyaknya anak-anak dari keluarga kurang mampu, anak yatim piatu, dan anak-anak yang ditinggalkan orang tuanya sehingga terancam putus sekolah.",
+        "Dari keresahan itulah muncul tekad bulat untuk menghadirkan solusi nyata melalui pendidikan pesantren yang merangkul dan memberdayakan. Pada fase awal berdirinya, Pondok Pesantren Babussalam membuka pintu seluas-luasnya dengan memberikan fasilitas penuh secara gratis—mulai dari seragam, biaya pendidikan, perlengkapan sekolah, tenaga pengajar, hingga kebutuhan makan sehari-hari bagi para santri. Ketulusan dan kepedulian ini perlahan mengetuk hati masyarakat dan membangkitkan semangat anak-anak muda untuk datang menimba ilmu dan mondok.",
+        "Seiring bertumbuhnya jumlah santri dan kepercayaan masyarakat, Pondok Pesantren Babussalam meneguhkan jati dirinya melalui dua pilar utama keilmuan:",
+        "• Tahfidz Al-Qur'an, yakni program menghafal dan menjaga kemurnian Al-Qur'an di dada para santri.",
+        "• Pendalaman Kitab Kuning, dengan menitikberatkan pada penguasaan ilmu alat (Nahwu dan Sharaf) agar para santri mampu membaca, memahami, dan menggali khazanah keilmuan Islam klasik secara mandiri.",
+        "Untuk membekali santri menghadapi tantangan zaman sekaligus menjawab persoalan kemandirian lulusan, pesantren ini juga mulai merintis penguatan Bahasa Arab dan Bahasa Inggris sebagai bahasa komunikasi dan keilmuan. Di samping pembinaan intelektual dan spiritual, Pondok Pesantren Babussalam turut menghidupkan olahraga sunnah yang menjadi daya tarik sekaligus kegemaran para santri, yakni berkuda dan memanah, sebagai sarana pembentukan fisik yang tangguh, fokus, dan berkarakter.",
+        "Berawal dari kepedulian terhadap anak-anak pinggir jalan dan kaum dhuafa pada Hari Santri 2020, Pondok Pesantren Babussalam terus bertumbuh menjadi ruang harapan—tempat di mana setiap anak mendapat kesempatan untuk belajar, berakhlak mulia, dan menata masa depan yang bermartabat."
+      ]
+    },
+    "alamatSingkat": "Jl. Dr. Soebandi No. 38, Tempurejo, Jember 68173"
+  },
+  "pengajian": [
+    {
+      "hari": [
+        1,
+        2
+      ],
+      "nama": "Senin - Selasa",
+      "kitab": "Tafsir",
+      "ikon": "buku",
+      "link": "#/quran",
+      "waktu": null
+    },
+    {
+      "hari": [
+        3,
+        4
+      ],
+      "nama": "Rabu - Kamis",
+      "kitab": "Fathul Qarib",
+      "ikon": "buku",
+      "link": "#/kitab/fathul",
+      "waktu": null
+    },
+    {
+      "hari": [
+        5
+      ],
+      "nama": "Jumat",
+      "kitab": "Hadis",
+      "ikon": "jam",
+      "link": "#/doa/arbain",
+      "waktu": null
+    },
+    {
+      "hari": [
+        6
+      ],
+      "nama": "Sabtu",
+      "kitab": "Sejarah & Peradaban Islam",
+      "ikon": "kitab",
+      "link": null,
+      "waktu": null
+    },
+    {
+      "hari": [
+        0
+      ],
+      "nama": "Ahad (Minggu)",
+      "kitab": "Akhlak",
+      "ikon": "jam",
+      "link": null,
+      "waktu": null
+    }
+  ],
+  "pengajianMasyarakat": {
+    "judul": "Pengajian Mingguan Masyarakat",
+    "keterangan": "Setiap Ahad - Putra & Putri",
+    "hari": [
+      0
+    ],
+    "waktu": null,
+    "tempat": null
+  },
+  "asrama": {
+    "judul": "Asrama Putra & Putri",
+    "keterangan": "Setoran Hafalan Setiap Sore",
+    "unit": [
+      {
+        "nama": "Asrama Putra",
+        "isi": [
+          "Setoran hafalan Al-Qur'an setiap sore"
+        ],
+        "pembina": null,
+        "kontak": null
+      },
+      {
+        "nama": "Asrama Putri",
+        "isi": [
+          "Setoran hafalan Al-Qur'an setiap sore"
+        ],
+        "pembina": null,
+        "kontak": null
+      }
+    ],
+    "fasilitas": [],
+    "tataTertib": []
+  },
+  "kegiatan": [
+    {
+      "nama": "Setoran Hafalan",
+      "jadwal": "Setiap sore",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "keterangan": "Santri asrama putra dan putri menyetorkan hafalan kepada pembina."
+    },
+    {
+      "nama": "Pengajian Kitab",
+      "jadwal": "Setiap hari, kitab berganti sesuai jadwal",
+      "hari": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "keterangan": "Lihat Jadwal Pengajian untuk kitab hari ini.",
+      "link": "#/pengajian"
+    },
+    {
+      "nama": "Pengajian Mingguan Masyarakat",
+      "jadwal": "Setiap Ahad",
+      "hari": [
+        0
+      ],
+      "keterangan": "Terbuka untuk masyarakat, putra dan putri."
+    }
+  ],
+  "psb": {
+    "buka": true,
+    "judul": "Penerimaan Santri Baru (PSB)",
+    "ajakan": "Ayo Daftar Sekarang! Hubungi Kami",
+    "keterangan": null,
+    "syarat": [],
+    "biaya": [],
+    "program": [
+      "Asrama Putra",
+      "Asrama Putri"
+    ]
+  },
+  "rekening": [],
+  "artikel": [
+    {
+      "id": "adab-sebelum-ilmu",
+      "kanal": "keislaman",
+      "kategori": "Akhlak",
+      "tanggal": "2026-11-28",
+      "judul": "Mengapa Santri Belajar Adab Sebelum Ilmu",
+      "penulis": "Redaksi",
+      "isi": [
+        "Di pesantren, pelajaran pertama sering kali bukan isi kitab, melainkan cara duduk di hadapan guru, cara memegang kitab, dan cara menyimak. Kebiasaan ini tampak sederhana, tetapi menjadi pintu bagi ilmu yang akan datang kemudian.",
+        "Adab melatih hati untuk menerima. Orang yang merasa sudah tahu sulit menerima nasihat, sedangkan orang yang rendah hati mendapat manfaat bahkan dari penjelasan yang pernah ia dengar.",
+        "Adab juga menjaga ilmu setelah diperoleh. Pengetahuan tanpa akhlak mudah berubah menjadi alat berdebat dan merendahkan. Dengan adab, ilmu menjadi jalan untuk melayani.",
+        "Mulailah dari yang kecil: menata niat, datang tepat waktu, mendengarkan sampai selesai, dan mendoakan guru setiap selesai belajar."
+      ]
+    },
+    {
+      "id": "tilawah-rutin",
+      "kanal": "keislaman",
+      "kategori": "Al-Qur'an",
+      "tanggal": "2026-11-27",
+      "judul": "Menjaga Tilawah Harian Saat Waktu Terasa Sempit",
+      "penulis": "Redaksi",
+      "isi": [
+        "Membaca Al-Qur'an setiap hari lebih mudah dijaga bila memiliki waktu tetap. Banyak orang memilih setelah Subuh atau sebelum tidur karena suasananya lebih tenang.",
+        "Mulailah dengan target yang ringan. Satu halaman yang dibaca setiap hari lebih bertahan daripada satu juz yang hanya dibaca sekali lalu berhenti.",
+        "Gunakan penanda bacaan agar tidak perlu mencari ayat terakhir. Di aplikasi ini, bacaan terakhir tersimpan dan dapat dilanjutkan dari halaman Al-Qur'an.",
+        "Bila terlewat satu hari, lanjutkan saja keesokan harinya tanpa menunggu waktu yang sempurna."
+      ]
+    },
+    {
+      "id": "ayyamul-bidh",
+      "kanal": "keislaman",
+      "kategori": "Fiqih",
+      "tanggal": "2026-11-26",
+      "judul": "Mengenal Puasa Ayyamul Bidh",
+      "penulis": "Redaksi",
+      "isi": [
+        "Ayyamul Bidh berarti hari-hari putih, yaitu tanggal 13, 14, dan 15 setiap bulan Hijriah ketika bulan tampak terang pada malam hari.",
+        "Puasa pada hari-hari itu hukumnya sunah, kecuali bertepatan dengan hari yang dilarang berpuasa seperti 13 Dzulhijjah yang termasuk hari tasyrik.",
+        "Jadwalnya dapat dilihat pada menu Kalender, tab Puasa. Karena awal bulan ditetapkan pemerintah melalui sidang isbat, periksa kembali tanggalnya bila ada pengumuman resmi."
+      ]
+    },
+    {
+      "id": "selamat-datang",
+      "kanal": "utama",
+      "kategori": "Kabar Pondok",
+      "tanggal": "2026-11-29",
+      "judul": "Selamat Datang di Aplikasi Pondok Pesantren Babussalam",
+      "penulis": "Redaksi",
+      "isi": [
+        "Aplikasi ini disiapkan untuk menemani ibadah harian santri, wali santri, alumni, dan masyarakat.",
+        "Di dalamnya tersedia Al-Qur'an dan terjemah, jadwal shalat, arah kiblat, kitab kuning, jadwal pengajian, wirid dan doa, kalender Hijriah, serta setoran hafalan. Sebagian besar dapat digunakan tanpa internet.",
+        "Kabar kegiatan pondok akan dimuat di halaman Artikel."
+      ]
+    },
+    {
+      "id": "panduan-jadwal",
+      "kanal": "utama",
+      "kategori": "Panduan",
+      "tanggal": "2026-11-29",
+      "judul": "Cara Mengatur Lokasi dan Pengingat Shalat",
+      "penulis": "Redaksi",
+      "isi": [
+        "Buka menu Akun, pilih Lokasi dan Waktu Shalat, lalu pilih kota atau gunakan lokasi perangkat.",
+        "Waktu shalat dapat disesuaikan beberapa menit agar selaras dengan jadwal masjid setempat.",
+        "Untuk pengingat, buka Notifikasi Waktu Shalat, aktifkan, dan pilih waktu yang diinginkan."
+      ]
+    }
+  ]
+}
