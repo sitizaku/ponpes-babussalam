@@ -192,6 +192,58 @@
         "Adab melatih hati untuk menerima. Orang yang merasa sudah tahu sulit menerima nasihat, sedangkan orang yang rendah hati mendapat manfaat bahkan dari penjelasan yang pernah ia dengar.",
         "Adab juga menjaga ilmu setelah diperoleh. Pengetahuan tanpa akhlak mudah berubah menjadi alat berdebat dan merendahkan. Dengan adab, ilmu menjadi jalan untuk melayani.",
         "Mulailah dari yang kecil: menata niat, datang tepat waktu, mendengarkan sampai selesai, dan mendoakan guru setiap selesai belajar."
+      ],
+      "dalil": [
+        {
+          "j": "quran",
+          "a": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا قِيلَ لَكُمۡ تَفَسَّحُواْ فِي ٱلۡمَجَٰلِسِ فَٱفۡسَحُواْ يَفۡسَحِ ٱللَّهُ لَكُمۡۖ وَإِذَا قِيلَ ٱنشُزُواْ فَٱنشُزُواْ يَرۡفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَٱلَّذِينَ أُوتُواْ ٱلۡعِلۡمَ دَرَجَٰتࣲۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرࣱ",
+          "t": "Wahai orang-orang yang beriman! Apabila dikatakan kepadamu, \"Berilah kelapangan di dalam majelis-majelis,\" maka lapangkanlah, niscaya Allah akan memberi kelapangan untukmu. Dan apabila dikatakan, \"Berdirilah kamu,\" maka berdirilah, niscaya Allah akan mengangkat (derajat) orang-orang yang beriman di antaramu dan orang-orang yang diberi ilmu beberapa derajat. Dan Allah Mahateliti atas apa yang kamu kerjakan",
+          "s": "QS. Al-Mujadilah: 11"
+        },
+        {
+          "j": "quran",
+          "a": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمࣲ",
+          "t": "Dan sesungguhnya engkau benar-benar, berbudi pekerti yang luhur",
+          "s": "QS. Al-Qalam: 4"
+        },
+        {
+          "j": "quran",
+          "a": "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمࣰا",
+          "t": "Maka Mahatinggi Allah, Raja yang sebenar-benarnya. Dan janganlah engkau (Muhammad) tergesa-gesa (membaca) Alquran sebelum selesai diwahyukan kepadamu, dan katakanlah, \"Ya Tuhanku, tambahkanlah ilmu kepadaku",
+          "s": "QS. Thaha: 114"
+        },
+        {
+          "j": "hadis",
+          "a": "فَإِنَّ خُلُقَ نَبِيِّ اللَّهِ صلى الله عليه وسلم كَانَ الْقُرْآنَ",
+          "t": "Sesungguhnya akhlak Nabi Allah ﷺ adalah Al-Qur’an. (Jawaban Sayyidah Aisyah ketika ditanya tentang akhlak Rasulullah ﷺ)",
+          "s": "HR. Muslim"
+        },
+        {
+          "j": "hadis",
+          "a": "لَيْسَ مِنَّا مَنْ لَمْ يَرْحَمْ صَغِيرَنَا وَيَعْرِفْ شَرَفَ كَبِيرِنَا",
+          "t": "Bukan termasuk golongan kami orang yang tidak menyayangi yang lebih muda dan tidak mengenal kemuliaan yang lebih tua.",
+          "s": "HR. At-Tirmidzi no. 1920, sahih"
+        },
+        {
+          "j": "ulama",
+          "t": "Ibu Imam Malik berpesan kepada putranya agar belajar adab dari gurunya, Rabi’ah, sebelum mengambil ilmunya. Pesan ini menjadi teladan bahwa adab didahulukan sebelum ilmu.",
+          "s": "Dinukil dalam kitab-kitab biografi ulama"
+        },
+        {
+          "j": "ulama",
+          "t": "Abdullah bin Al-Mubarak dinukil berkata bahwa ia mempelajari adab lebih lama daripada mempelajari ilmu, menunjukkan betapa pentingnya adab bagi penuntut ilmu.",
+          "s": "Abdullah bin Al-Mubarak"
+        },
+        {
+          "j": "ulama",
+          "t": "Hadratussyaikh KH. Hasyim Asy’ari menulis kitab khusus tentang adab guru dan murid. Beliau menegaskan bahwa ilmu yang tidak disertai adab tidak akan membawa manfaat dan keberkahan.",
+          "s": "KH. Hasyim Asy’ari, Adabul ‘Alim wal Muta‘allim"
+        },
+        {
+          "j": "ulama",
+          "t": "Ketika menafsirkan Al-Mujadilah ayat 11, para mufassir menjelaskan bahwa Allah mengangkat derajat orang beriman dan orang berilmu; ilmu yang diangkat derajatnya adalah ilmu yang disertai iman dan amal.",
+          "s": "Ringkasan dari Tafsir Ibnu Katsir"
+        }
       ]
     },
     {
@@ -206,6 +258,53 @@
         "Mulailah dengan target yang ringan. Satu halaman yang dibaca setiap hari lebih bertahan daripada satu juz yang hanya dibaca sekali lalu berhenti.",
         "Gunakan penanda bacaan agar tidak perlu mencari ayat terakhir. Di aplikasi ini, bacaan terakhir tersimpan dan dapat dilanjutkan dari halaman Al-Qur'an.",
         "Bila terlewat satu hari, lanjutkan saja keesokan harinya tanpa menunggu waktu yang sempurna."
+      ],
+      "dalil": [
+        {
+          "j": "quran",
+          "a": "إِنَّ ٱلَّذِينَ يَتۡلُونَ كِتَٰبَ ٱللَّهِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرࣰّا وَعَلَانِيَةࣰ يَرۡجُونَ تِجَٰرَةࣰ لَّن تَبُورَ",
+          "t": "Sesungguhnya orang-orang yang selalu membaca Kitab Allah (Alquran) dan melak­sana­kan salat dan menginfakkan sebagian rezeki yang Kami anugerahkan kepadanya dengan diam-diam dan terang-terangan, mereka itu mengharapkan perdagangan yang tidak akan rugi",
+          "s": "QS. Fathir: 29"
+        },
+        {
+          "j": "quran",
+          "a": "أَوۡ زِدۡ عَلَيۡهِ وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا",
+          "t": "atau lebih dari (seperdua) itu, dan bacalah Alquran itu dengan perlahan-lahan",
+          "s": "QS. Al-Muzzammil: 4"
+        },
+        {
+          "j": "hadis",
+          "a": "اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لِأَصْحَابِهِ",
+          "t": "Bacalah Al-Qur’an, karena pada hari kiamat ia akan datang memberi syafaat kepada para pembacanya.",
+          "s": "HR. Muslim, dari Abu Umamah"
+        },
+        {
+          "j": "hadis",
+          "a": "وَأَنَّ أَحَبَّ الْأَعْمَالِ أَدْوَمُهَا إِلَى اللَّهِ وَإِنْ قَلَّ",
+          "t": "Dan sesungguhnya amalan yang paling dicintai Allah adalah yang paling terus-menerus dikerjakan, walaupun sedikit.",
+          "s": "HR. Al-Bukhari no. 6464, dari Aisyah"
+        },
+        {
+          "j": "hadis",
+          "a": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+          "t": "Sebaik-baik kalian adalah orang yang belajar Al-Qur’an dan mengajarkannya.",
+          "s": "HR. Al-Bukhari no. 5027, dari Utsman bin Affan"
+        },
+        {
+          "j": "ulama",
+          "t": "Imam An-Nawawi menganjurkan setiap muslim memiliki wirid bacaan Al-Qur’an harian yang dijaga, dengan kadar sesuai kemampuan dan kesempatan, serta tidak meninggalkannya.",
+          "s": "Imam An-Nawawi, At-Tibyan fi Adabi Hamalatil Qur’an"
+        },
+        {
+          "j": "ulama",
+          "t": "Ibnu Katsir menjelaskan bahwa Fathir ayat 29 memuji orang yang terus-menerus membaca Kitab Allah, mendirikan shalat, dan berinfak; mereka mengharap pahala yang pasti didapat dari Allah.",
+          "s": "Ringkasan dari Tafsir Ibnu Katsir"
+        },
+        {
+          "j": "ulama",
+          "t": "Tentang Al-Muzzammil ayat 4, para mufassir menjelaskan bahwa tartil berarti membaca dengan perlahan dan jelas, karena cara itu membantu memahami dan merenungkan maknanya.",
+          "s": "Ringkasan dari kitab-kitab tafsir"
+        }
       ]
     },
     {
@@ -219,6 +318,41 @@
         "Ayyamul Bidh berarti hari-hari putih, yaitu tanggal 13, 14, dan 15 setiap bulan Hijriah ketika bulan tampak terang pada malam hari.",
         "Puasa pada hari-hari itu hukumnya sunah, kecuali bertepatan dengan hari yang dilarang berpuasa seperti 13 Dzulhijjah yang termasuk hari tasyrik.",
         "Jadwalnya dapat dilihat pada menu Kalender, tab Puasa. Karena awal bulan ditetapkan pemerintah melalui sidang isbat, periksa kembali tanggalnya bila ada pengumuman resmi."
+      ],
+      "dalil": [
+        {
+          "j": "quran",
+          "a": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ أَيَّامࣰا مَّعۡدُودَٰتࣲۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ عَلَىٰ سَفَرࣲ فَعِدَّةࣱ مِّنۡ أَيَّامٍ أُخَرَۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةࣱ طَعَامُ مِسۡكِينࣲۖ فَمَن تَطَوَّعَ خَيۡرࣰا فَهُوَ خَيۡرࣱ لَّهُۥۚ وَأَن تَصُومُواْ خَيۡرࣱ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+          "t": "Wahai orang-orang yang beriman! Diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang sebelum kamu agar kamu bertakwa (Yaitu) beberapa hari tertentu. Maka barang siapa di antara kamu sakit atau dalam perjalanan (lalu tidak berpuasa), maka (wajib mengganti) sebanyak hari (yang dia tidak berpuasa itu) pada hari-hari yang lain. Dan bagi orang yang berat menjalankannya, wajib membayar fidyah, yaitu memberi makan seorang miskin. Tetapi barang siapa dengan kerelaan hati mengerjakan kebajikan, maka itu lebih baik baginya, dan puasamu itu lebih baik bagimu jika kamu mengetahui",
+          "s": "QS. Al-Baqarah: 183–184"
+        },
+        {
+          "j": "hadis",
+          "a": "يَا أَبَا ذَرٍّ إِذَا صُمْتَ مِنَ الشَّهْرِ ثَلَاثَةَ أَيَّامٍ فَصُمْ ثَلَاثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ عَشْرَةَ",
+          "t": "Wahai Abu Dzar, jika engkau berpuasa tiga hari dalam sebulan, maka berpuasalah pada tanggal 13, 14, dan 15.",
+          "s": "HR. At-Tirmidzi no. 761, hasan"
+        },
+        {
+          "j": "hadis",
+          "a": "أَوْصَانِي خَلِيلِي صلى الله عليه وسلم بِثَلَاثٍ: صِيَامِ ثَلَاثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، وَرَكْعَتَيِ الضُّحَى، وَأَنْ أُوتِرَ قَبْلَ أَنْ أَنَامَ",
+          "t": "Kekasihku ﷺ berwasiat kepadaku tiga hal: puasa tiga hari setiap bulan, dua rakaat Dhuha, dan shalat witir sebelum tidur.",
+          "s": "HR. Al-Bukhari no. 1981, dari Abu Hurairah"
+        },
+        {
+          "j": "ulama",
+          "t": "Imam An-Nawawi menyebutkan bahwa puasa tiga hari setiap bulan hukumnya sunah, dan yang paling utama dikerjakan pada hari-hari putih, yaitu tanggal 13, 14, dan 15.",
+          "s": "Imam An-Nawawi, Al-Majmu‘ Syarh al-Muhadzdzab"
+        },
+        {
+          "j": "ulama",
+          "t": "Ibnu Hajar Al-Asqalani menjelaskan bahwa hari-hari itu disebut “putih” karena malam-malamnya terang oleh cahaya bulan purnama dari awal hingga akhir malam.",
+          "s": "Ibnu Hajar, Fathul Bari"
+        },
+        {
+          "j": "ulama",
+          "t": "Para mufassir menjelaskan potongan Al-Baqarah ayat 184 “barang siapa dengan kerelaan hati mengerjakan kebajikan, maka itu lebih baik baginya” sebagai dorongan menambah amal kebaikan, termasuk puasa sunah.",
+          "s": "Ringkasan dari kitab-kitab tafsir"
+        }
       ]
     },
     {
