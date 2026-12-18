@@ -1,0 +1,18 @@
+{
+  "name": "Pondok Pesantren Babussalam",
+  "short_name": "Babussalam",
+  "description": "Al-Qur'an tajwid, jadwal shalat, kiblat, doa, kitab, dan kalender Hijriah Pondok Pesantren Babussalam.",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#042a21",
+  "theme_color": "#063a2d",
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
