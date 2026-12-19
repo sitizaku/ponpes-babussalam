@@ -1,0 +1,15 @@
+// Ambil yang terbaru bila ada internet, pakai simpanan bila tidak ada.
+const N = 'data-santri-1', F = ['./', 'gaya.css', 'app.js', 'logika.js', 'manifest.webmanifest', 'ikon-192.png', 'ikon-512.png', 'ikon-apple.png'];
+self.addEventListener('install', e => e.waitUntil(caches.open(N).then(c => c.addAll(F)).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
+  e.respondWith((async () => {
+    const c = await caches.open(N), lama = () => c.match(e.request, { ignoreSearch: true });
+    try {
+      const r = await fetch(e.request, { signal: AbortSignal.timeout(5000) });
+      if (r.ok) { const s = r.clone(); e.waitUntil(c.put(e.request, s)); return r; }
+      return (await lama()) || r;
+    } catch (x) { const r = await lama(); if (r) return r; throw x; }
+  })());
+});
