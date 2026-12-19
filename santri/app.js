@@ -85,7 +85,8 @@ function daftarSantri() {
 }
 const MENU = { beranda: 'Beranda', santri: 'Santri', rekap: 'Rekap', data: 'Data' };
 function gambar() {
-  $('#judul').textContent = { beranda: 'Data Santri', santri: 'Daftar Santri', rekap: 'Rekap Pulang', data: 'Data dan Cadangan' }[hal];
+  const dash = hal === 'beranda'; document.body.classList.toggle('dash', dash); $('#anak').textContent = dash ? 'Pondok Pesantren' : 'Pondok Pesantren Babussalam';
+  $('#judul').textContent = { beranda: 'Babussalam', santri: 'Daftar Santri', rekap: 'Rekap Pulang', data: 'Data dan Cadangan' }[hal];
   isi.innerHTML = H[hal](); if (hal === 'rekap') { const m = $('#masa'); m.value = masa; if (!m.value) { masa = 'bulan'; return gambar(); } }
   $('#nav').innerHTML = Object.entries(MENU).map(([k, n]) => `<button data-a="ke" data-v="${k}" ${k === hal ? 'aria-current="page"' : ''}>${I[k]}${n}</button>`).join('');
 }
