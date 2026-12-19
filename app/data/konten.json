@@ -181,6 +181,21 @@
   "rekening": [],
   "artikel": [
     {
+      "id": "perbarui-aplikasi",
+      "kanal": "utama",
+      "kategori": "Pengumuman",
+      "tanggal": "2026-12-19",
+      "sampaiVersi": "1.9.0",
+      "judul": "Perbarui Aplikasi Anda, Versi Baru Sudah Tersedia",
+      "penulis": "Redaksi",
+      "isi": [
+        "Versi terbaru aplikasi Pondok Pesantren Babussalam sudah tersedia. Isinya antara lain murattal 8 qari, Ulang Hafalan, serta Simthud Durar, Maulid Ad-Diba'i, Al-Barzanji, dan Ratibul Haddad yang lebih lengkap.",
+        "Cara memperbarui di HP Android: buka ponpesbabussalam.or.id/unduh di browser, ketuk Unduh APK, lalu buka berkasnya dan ketuk Perbarui atau Instal.",
+        "Jangan menghapus aplikasi yang lama. Pasang langsung di atasnya supaya catatan hafalan, bookmark, dan pengaturan tetap tersimpan.",
+        "Pemasangan ini cukup dilakukan satu kali. Mulai versi 1.10.0, isi aplikasi diperbarui otomatis saat HP tersambung internet."
+      ]
+    },
+    {
       "id": "adab-sebelum-ilmu",
       "kanal": "keislaman",
       "kategori": "Akhlak",
