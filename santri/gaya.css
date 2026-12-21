@@ -53,3 +53,9 @@ th{font-size:14.5px;color:var(--redup);font-weight:600}tr+tr td,tbody td{border-
 .info{background:var(--krem);border-radius:14px;padding:14px;margin-top:14px;color:#5d3d05}.info .tb{display:block;margin-top:10px}
 .ket{color:var(--redup);font-size:15.5px;margin-top:8px}
 @media(min-width:660px){dialog{margin:auto;border-radius:20px;max-height:88dvh}dialog.penuh{height:88dvh}}
+.seg{display:flex;background:#dde5e1;border-radius:13px;padding:4px;gap:4px}.seg button{flex:1;min-height:48px;border-radius:10px;font-weight:600;color:var(--redup);font-size:15.5px;line-height:1.2;padding:4px 6px}.seg [aria-pressed=true]{background:var(--kartu);color:var(--hijau);box-shadow:0 1px 3px #0000002a}
+.sebaris{display:flex;gap:8px}.sebaris input{flex:1;min-width:0;font-size:20px;font-weight:600}
+.grup{background:var(--krem);border:1px solid #ecd9ae;border-radius:14px;padding:14px;margin-top:20px}.grup input{background:#fff}
+.rinci{border:1px solid var(--garis);padding:4px 14px;margin-top:12px}.rinci p{padding:10px 0;overflow-wrap:anywhere}.rinci p+p{border-top:1px solid var(--garis)}.rinci small{display:block;color:var(--redup);font-size:14px}
+a{color:var(--hijau);font-weight:600}.tanda.lunas{background:var(--muda);color:#08503b}
+nav button{font-size:13px}
