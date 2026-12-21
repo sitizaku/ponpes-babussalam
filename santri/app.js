@@ -1,7 +1,7 @@
 import { ALASAN, SEBAGAI, tglLokal, tambahHari, selisihHari, idBaru, kosong, orangBaru, santriAktif, calonSantri, kunciNama, fee, rupiah, izinSah, petaPulang, ringkas, rekap, uraiNama, bersihkan, gabung, csv, csvFee, urutNama } from './logika.js';
 
 // Naikkan VERSI bersama santri/versi.json setiap ada perubahan, agar HP yang membuka aplikasi melihat tombol Perbarui.
-const VERSI = '1.4.0';
+const VERSI = '1.4.1';
 const KUNCI = 'babussalam-data-santri', $ = s => document.querySelector(s), isi = $('#isi'), L = $('#lembar');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const sv = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
@@ -215,7 +215,13 @@ const A = {
   ke(b) { hal = b.dataset.v; cari = ''; gambar(); scrollTo(0, 0); }, tutup() { L.close(); },
   tombolBaru() { baru ? A.lihatBaru() : cekVersi(true); },
   lihatBaru() { lembar(`Versi baru ${baru.versi}`, `<p>Yang baru:</p><ul class="baru">${(baru.catatan || []).map(c => `<li>${esc(c)}</li>`).join('')}</ul><p class="ket">Data santri tidak berubah dan tidak hilang.</p>`, '<button class="tb" data-a="perbarui">Perbarui sekarang</button>'); },
-  async perbarui(b) { b.disabled = true; b.textContent = 'Memperbarui…'; try { const r = await navigator.serviceWorker?.getRegistration(); await r?.update(); } catch {} location.reload(); },
+  async perbarui(b) {
+    b.disabled = true; b.textContent = 'Memperbarui…';
+    // Ambil ulang berkas dari website, bukan salinan lama yang disimpan browser.
+    try { const r = await navigator.serviceWorker?.getRegistration(); await r?.update(); } catch {}
+    await Promise.all(['./', 'app.js', 'logika.js', 'gaya.css', 'index.html'].map(f => fetch(f, { cache: 'reload' }).catch(() => {})));
+    location.reload();
+  },
   saring(b) { saring = b.dataset.v; lihatKeluar = false; gambar(); }, keluar() { lihatKeluar = !lihatKeluar; gambar(); },
   tambah: () => isiOrang(null, 'santri'), banyak: isiBanyak, lihat: b => lihat(b.dataset.id), ubahSantri: b => isiOrang(cariSantri(b.dataset.id), 'santri'),
   tambahCalon: () => isiOrang(null, 'calon'), ubahCalon: b => isiOrang(cariSantri(b.dataset.id), 'calon'), lihatCalon: b => lihatCalon(b.dataset.id), lihatFee: b => lihatFee(b.dataset.v),

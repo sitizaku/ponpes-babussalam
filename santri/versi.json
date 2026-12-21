@@ -1,7 +1,8 @@
 {
-  "versi": "1.4.0",
+  "versi": "1.4.1",
   "catatan": [
     "Tombol Pembaruan selalu ada di pojok kanan atas. Tekan untuk memeriksa versi baru.",
-    "Bila ada versi baru, tombolnya berubah menjadi Perbarui berwarna emas dengan titik merah."
+    "Bila ada versi baru, tombolnya berubah menjadi Perbarui berwarna emas dengan titik merah.",
+    "Perbarui sekarang langsung mengambil versi terbaru."
   ]
 }
