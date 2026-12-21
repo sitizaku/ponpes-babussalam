@@ -1,9 +1,9 @@
 // Ambil yang terbaru bila ada internet, pakai simpanan bila tidak ada.
-const N = 'data-santri-2', F = ['./', 'gaya.css', 'app.js', 'logika.js', 'manifest.webmanifest', 'versi.json', 'logo.svg', 'mandala.svg', 'cinzel.woff2', 'ikon-192.png', 'ikon-512.png', 'ikon-apple.png'];
+const N = 'data-santri-3', F = ['./', 'gaya.css', 'app.js', 'logika.js', 'manifest.webmanifest', 'logo.svg', 'mandala.svg', 'cinzel.woff2', 'ikon-192.png', 'ikon-512.png', 'ikon-apple.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(N).then(c => c.addAll(F)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('data-santri-') && x !== N).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
+  if (e.request.method !== 'GET' || e.request.cache === 'no-store' || !e.request.url.startsWith(self.registration.scope)) return;
   e.respondWith((async () => {
     const c = await caches.open(N), lama = () => c.match(e.request, { ignoreSearch: true });
     try {

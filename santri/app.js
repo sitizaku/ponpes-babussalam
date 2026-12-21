@@ -1,7 +1,7 @@
 import { ALASAN, SEBAGAI, tglLokal, tambahHari, selisihHari, idBaru, kosong, orangBaru, santriAktif, calonSantri, kunciNama, fee, rupiah, izinSah, petaPulang, ringkas, rekap, uraiNama, bersihkan, gabung, csv, csvFee, urutNama } from './logika.js';
 
 // Naikkan VERSI bersama santri/versi.json setiap ada perubahan, agar HP yang membuka aplikasi melihat tombol Perbarui.
-const VERSI = '1.3.0';
+const VERSI = '1.4.0';
 const KUNCI = 'babussalam-data-santri', $ = s => document.querySelector(s), isi = $('#isi'), L = $('#lembar');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const sv = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
@@ -87,7 +87,7 @@ ${r.santri.length ? `<h2>Santri pulang berapa kali</h2><div class="kartu">${r.sa
   data() {
     return `<h2 style="margin-top:0">Cadangan data</h2><div class="kartu" style="padding:16px"><p>Data santri hanya ada di HP ini. Simpan cadangan ke Google Drive atau WhatsApp Anda sendiri, minimal seminggu sekali.</p><p class="ket">Terakhir dicadangkan: ${db.cadang ? tgl(tglLokal(new Date(db.cadang))) : 'belum pernah'}</p><div class="tumpuk"><button class="tb" data-a="cadangkan">Cadangkan data</button><button class="tb g" data-a="pulihkan">Ambil dari berkas cadangan</button></div></div>
 <h2>Dipakai di dua HP</h2><div class="kartu" style="padding:16px"><p>Cadangkan di HP pertama, kirim berkasnya, lalu ambil di HP kedua. Catatan kedua HP digabung, tidak saling menghapus. HP tidak tersambung otomatis, jadi ulangi setiap kali ada perubahan.</p></div>
-<h2>Versi aplikasi</h2><div class="kartu" style="padding:16px"><p>Versi ${VERSI}. Bila ada versi baru, tombol <b>Perbarui</b> muncul di pojok kanan atas.</p></div>
+<h2>Versi aplikasi</h2><div class="kartu" style="padding:16px"><p>Versi ${VERSI}. Tekan tombol <b>Pembaruan</b> di pojok kanan atas untuk memeriksa versi baru. Bila ada, tombolnya berubah menjadi <b>Perbarui</b> berwarna emas.</p></div>
 <h2>Pasang di HP</h2><div class="kartu" style="padding:16px"><p>Buka menu browser, lalu pilih <b>Tambahkan ke Layar Utama</b>. Setelah dipasang, aplikasi bisa dibuka tanpa internet.</p></div>`;
   }
 };
@@ -213,6 +213,7 @@ async function kirim(nama, isiB, jenis) {
 /* ---------- tindakan ---------- */
 const A = {
   ke(b) { hal = b.dataset.v; cari = ''; gambar(); scrollTo(0, 0); }, tutup() { L.close(); },
+  tombolBaru() { baru ? A.lihatBaru() : cekVersi(true); },
   lihatBaru() { lembar(`Versi baru ${baru.versi}`, `<p>Yang baru:</p><ul class="baru">${(baru.catatan || []).map(c => `<li>${esc(c)}</li>`).join('')}</ul><p class="ket">Data santri tidak berubah dan tidak hilang.</p>`, '<button class="tb" data-a="perbarui">Perbarui sekarang</button>'); },
   async perbarui(b) { b.disabled = true; b.textContent = 'Memperbarui…'; try { const r = await navigator.serviceWorker?.getRegistration(); await r?.update(); } catch {} location.reload(); },
   saring(b) { saring = b.dataset.v; lihatKeluar = false; gambar(); }, keluar() { lihatKeluar = !lihatKeluar; gambar(); },
@@ -307,13 +308,18 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) { ce
 // Pembaruan: bandingkan dengan versi.json di website; tombol muncul di pojok kanan atas.
 let baru = null;
 const lebihBaru = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
-async function cekVersi() {
-  try {
-    const v = await (await fetch('versi.json', { cache: 'no-store' })).json();
-    if (typeof v?.versi !== 'string' || !lebihBaru(v.versi, VERSI)) return;
-    baru = v; const b = $('#perbarui'); b.innerHTML = `${I.baru}<span>Perbarui</span>`; b.setAttribute('aria-label', `Ada versi baru ${v.versi}, perbarui aplikasi`); b.hidden = false;
-  } catch {}
+function tombol(teks, label) { const b = $('#perbarui'); b.className = baru ? 'ada' : ''; b.innerHTML = `${I.baru}<span>${teks}</span>`; b.setAttribute('aria-label', label); }
+let memeriksa = false;
+async function cekVersi(tangan) {
+  if (memeriksa) return; memeriksa = true; const b = $('#perbarui');
+  if (tangan) { b.disabled = true; tombol('Memeriksa…', 'Sedang memeriksa pembaruan'); }
+  let v = null; try { v = await (await fetch('versi.json', { cache: 'no-store' })).json(); } catch {}
+  memeriksa = false; b.disabled = false;
+  if (typeof v?.versi === 'string' && lebihBaru(v.versi, VERSI)) { baru = v; tombol('Perbarui', `Ada versi baru ${v.versi}, perbarui aplikasi`); if (tangan) A.lihatBaru(); return; }
+  tombol('Pembaruan', 'Periksa pembaruan aplikasi');
+  if (tangan) kabar(v ? `Sudah versi terbaru (${VERSI}).` : 'Tidak bisa memeriksa: tidak ada internet. Coba lagi nanti.');
 }
+tombol('Pembaruan', 'Periksa pembaruan aplikasi');
 cekVersi(); setInterval(cekVersi, 5 * 60e3);
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 gambar();
